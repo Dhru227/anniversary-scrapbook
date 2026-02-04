@@ -1,0 +1,81 @@
+:root {
+    /* Stardew Palette */
+    --stardew-wood-light: #e6a05d;
+    --stardew-wood-dark: #6e3d23;
+    --stardew-border: #4d2b1a;
+    --stardew-bg: #f9d9a5;
+    --stardew-panel: #ffebc5;
+    --stardew-green: #348e3d;
+    --stardew-text: #4b2413;
+    --cherry-red: #cc0000;
+}
+
+/* Base Body Styles */
+body {
+    background-color: #5da341;
+    /* Grass Green */
+    background-image: radial-gradient(#4d8b31 20%, transparent 20%), radial-gradient(#4d8b31 20%, transparent 20%);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+    color: var(--stardew-text);
+}
+
+/* Journal Page with Custom Background [cite: 46-50, 85] */
+.journal-page {
+    background-image: url('../assets/images/webImage.png');
+    background-size: cover;
+    background-position: center;
+    border-left: 16px solid var(--stardew-wood-dark);
+    position: relative;
+}
+
+/* Tint Overlay for readability */
+.journal-page::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 235, 197, 0.5);
+    /* Warm tan tint */
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Typography [cite: 22-26] */
+.handwriting-font {
+    font-family: 'Gloria Hallelujah', cursive;
+}
+
+.retro-font {
+    font-family: 'VT323', monospace;
+}
+
+.serif-font {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Follow Path Animation [cite: 66-70] */
+@keyframes followPath {
+    0% {
+        transform: translate(0vw, 0vh);
+    }
+
+    25% {
+        transform: translate(80vw, 0vh);
+    }
+
+    50% {
+        transform: translate(80vw, 80vh);
+    }
+
+    75% {
+        transform: translate(0vw, 80vh);
+    }
+
+    100% {
+        transform: translate(0vw, 0vh);
+    }
+}
+
+.animate-follow {
+    animation: followPath 20s linear infinite;
+}

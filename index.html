@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anniversary Scrapbook</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=VT323&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <style>
+        @theme {
+            --color-cherry-red: #cc0000;
+            --color-deep-red: #8b0000;
+            --color-cherry-blossom: #ffb7c5;
+            --color-cream: #FFFDD0;
+            --color-paper: #fdfbf7;
+            --color-charcoal: #4A4A4A;
+        }
+    </style>
+    <link rel="stylesheet" href="css/globals.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-stardew-pattern text-charcoal font-serif overflow-x-hidden">
+
+    <div class="texture-overlay fixed inset-0 pointer-events-none z-[-1] opacity-60 mix-blend-multiply"></div>
+
+    <main id="app" class="relative min-h-screen flex items-center justify-center p-4">
+        <div
+            class="journal-page relative w-full max-w-6xl min-h-[85vh] bg-[#fafafa] shadow-2xl md:border-l-[16px] md:border-l-[#8b0000] border-r-[12px] border-[#e0e0e0] mx-auto overflow-hidden">
+            <div class="dot-grid absolute inset-0 pointer-events-none opacity-20"></div>
+            <div id="main-content" class="relative z-10 p-8 md:p-16">
+            </div>
+        </div>
+    </main>
+
+
+    <div id="tab-navigation"></div>
+    <div id="powerpuff-container" class="relative z-40"></div>
+    <div id="music-player-container"></div>
+    <div id="floating-doodles" class="fixed inset-0 pointer-events-none z-0 overflow-hidden"></div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

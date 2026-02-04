@@ -1,0 +1,69 @@
+@keyframes spin-slow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin-slow {
+    animation: spin-slow 3s linear infinite;
+}
+
+@keyframes pulse-soft {
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+
+@keyframes followPath {
+    0% {
+        transform: translate(0vw, 0vh);
+    }
+
+    25% {
+        transform: translate(80vw, 0vh);
+    }
+
+    50% {
+        transform: translate(80vw, 80vh);
+    }
+
+    75% {
+        transform: translate(0vw, 80vh);
+    }
+
+    100% {
+        transform: translate(0vw, 0vh);
+    }
+}
+
+.animate-follow {
+    animation: followPath 20s linear infinite;
+}
+
+/* Vertical drift and rotation cycle  */
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.4;
+    }
+
+    50% {
+        transform: translateY(-30px) rotate(10deg);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(0) rotate(-10deg);
+        opacity: 0.4;
+    }
+}
+
+.animate-float {
+    animation: float ease-in-out infinite;
+}
